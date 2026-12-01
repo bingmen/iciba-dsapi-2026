@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-11-30 21:16:32 UTC+8
+> 最后更新: 2026-12-02 04:45:25 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -338,3 +338,5 @@
 | 6153 | 2026-11-28 | There is beauty in letting go. | 在放下之中亦有美感。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/301339290556a4d2082ce0a8c021f579.mp3) | [![2026-11-28](https://staticedu-wps-cache.iciba.com/image/8f826fe4889239c224417136d408aecd.png)](https://staticedu-wps-cache.iciba.com/image/8f826fe4889239c224417136d408aecd.png) |
 | 6154 | 2026-11-29 | The quiet of late autumn heals loud days. | 深秋的安静，能治愈喧闹的日子。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/3ac5f134e8ca27ae895e29b815c2187e.mp3) | [![2026-11-29](https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png)](https://staticedu-wps-cache.iciba.com/image/b927a8c24574dee3d52964c674ad73dc.png) |
 | 6155 | 2026-11-30 | The last leaves fall, making room for the coming snow. | 最后的叶子落尽，为将至的雪腾出地方。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/bc93d4f285ff5377b324d4f27d981f9c.mp3) | [![2026-11-30](https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png)](https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png) |
+| 6156 | 2026-12-01 | December begins, and the year softens into white. | 十二月开始，一年渐渐变白变软。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/4900102fbfad34b6a3ef0fe833324ecb.mp3) | [![2026-12-01](https://staticedu-wps-cache.iciba.com/image/f098358879de6a9fa6f44fc61705cd9e.png)](https://staticedu-wps-cache.iciba.com/image/f098358879de6a9fa6f44fc61705cd9e.png) |
+| 6157 | 2026-12-02 | Cold mornings make warm hands a treasure. | 清晨越冷，暖手越是珍贵。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/2e512b8c4f7698d9f250d8ef81a49ad4.mp3) | [![2026-12-02](https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png)](https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png) |
