@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-02 04:45:25 UTC+8
+> 最后更新: 2026-12-03 09:55:36 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -340,3 +340,4 @@
 | 6155 | 2026-11-30 | The last leaves fall, making room for the coming snow. | 最后的叶子落尽，为将至的雪腾出地方。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/bc93d4f285ff5377b324d4f27d981f9c.mp3) | [![2026-11-30](https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png)](https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png) |
 | 6156 | 2026-12-01 | December begins, and the year softens into white. | 十二月开始，一年渐渐变白变软。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/4900102fbfad34b6a3ef0fe833324ecb.mp3) | [![2026-12-01](https://staticedu-wps-cache.iciba.com/image/f098358879de6a9fa6f44fc61705cd9e.png)](https://staticedu-wps-cache.iciba.com/image/f098358879de6a9fa6f44fc61705cd9e.png) |
 | 6157 | 2026-12-02 | Cold mornings make warm hands a treasure. | 清晨越冷，暖手越是珍贵。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/2e512b8c4f7698d9f250d8ef81a49ad4.mp3) | [![2026-12-02](https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png)](https://staticedu-wps-cache.iciba.com/image/5e811a1021629cf4481d9a512d9feb70.png) |
+| 6158 | 2026-12-03 | A long coat carries more courage than it looks. | 一件长大衣，藏着比看起来更多的勇气。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/bdbfac4c17b0764a4475e968d4d3697c.mp3) | [![2026-12-03](https://staticedu-wps-cache.iciba.com/image/9f7013d8ca172e270598d7d082f0bdaf.png)](https://staticedu-wps-cache.iciba.com/image/9f7013d8ca172e270598d7d082f0bdaf.png) |
