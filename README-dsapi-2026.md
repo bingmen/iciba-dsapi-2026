@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-05 19:41:45 UTC+8
+> 最后更新: 2026-12-06 19:39:20 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -343,3 +343,4 @@
 | 6158 | 2026-12-03 | A long coat carries more courage than it looks. | 一件长大衣，藏着比看起来更多的勇气。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/bdbfac4c17b0764a4475e968d4d3697c.mp3) | [![2026-12-03](https://staticedu-wps-cache.iciba.com/image/9f7013d8ca172e270598d7d082f0bdaf.png)](https://staticedu-wps-cache.iciba.com/image/9f7013d8ca172e270598d7d082f0bdaf.png) |
 | 6159 | 2026-12-04 | The shortest days still hold the longest stars. | 白昼最短的日子，星子却亮得最久。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/733e4f09a5a7c4830956eb942b4a3e8e.mp3) | [![2026-12-04](https://staticedu-wps-cache.iciba.com/image/1ca5d4dedb723618b2e53c5e322d1375.png)](https://staticedu-wps-cache.iciba.com/image/1ca5d4dedb723618b2e53c5e322d1375.png) |
 | 6160 | 2026-12-05 | I am not afraid of storms, for I am learning how to sail my ship. | 我不怕风暴，因为我正在学习驾驭我的船。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/e4cd631f703a0fdc677fa15ec7c1fa18.mp3) | [![2026-12-05](https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png)](https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png) |
+| 6161 | 2026-12-06 | Winter nights are just days wearing softer light. | 冬夜，不过是换上柔光的白天。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/107e6448c175f220b6fa2a2b59aceda3.mp3) | [![2026-12-06](https://staticedu-wps-cache.iciba.com/image/a280dc0d6094b09ef3186607aec1af84.png)](https://staticedu-wps-cache.iciba.com/image/a280dc0d6094b09ef3186607aec1af84.png) |
