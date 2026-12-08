@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-07 20:59:45 UTC+8
+> 最后更新: 2026-12-08 13:31:23 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -345,3 +345,4 @@
 | 6160 | 2026-12-05 | I am not afraid of storms, for I am learning how to sail my ship. | 我不怕风暴，因为我正在学习驾驭我的船。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/e4cd631f703a0fdc677fa15ec7c1fa18.mp3) | [![2026-12-05](https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png)](https://staticedu-wps-cache.iciba.com/image/93ac9c2d6bbf862d46f0f552579bc51a.png) |
 | 6161 | 2026-12-06 | Winter nights are just days wearing softer light. | 冬夜，不过是换上柔光的白天。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/107e6448c175f220b6fa2a2b59aceda3.mp3) | [![2026-12-06](https://staticedu-wps-cache.iciba.com/image/a280dc0d6094b09ef3186607aec1af84.png)](https://staticedu-wps-cache.iciba.com/image/a280dc0d6094b09ef3186607aec1af84.png) |
 | 6162 | 2026-12-07 | Heavy snow arrives, and the world turns one page whiter. | 大雪到来，世界翻过更白的一页。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/dde12540b6f0242769db2366ce1a1894.mp3) | [![2026-12-07](https://staticedu-wps-cache.iciba.com/image/61c86fa552c99a1a7e9c956a9de5d4bf.png)](https://staticedu-wps-cache.iciba.com/image/61c86fa552c99a1a7e9c956a9de5d4bf.png) |
+| 6163 | 2026-12-08 | Your breath in the cold proves you are trying. | 寒风里的白气，是你努力过的证明。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/a889cc187a30ed2b89a6b8555b18c599.mp3) | [![2026-12-08](https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png)](https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png) |
