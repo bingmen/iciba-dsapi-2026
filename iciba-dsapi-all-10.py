@@ -1,23 +1,25 @@
-# iciba-dsapi-all-0.5.1.py
+# iciba-dsapi-all-0.6.0.py
 # github.com/shenjuexiao
-# 20261115
+# 20261208
 
-# iciba-dsapi-all.py
+# iciba-dsapi-all-10.py
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
 """
-iciba-dsapi-all.py
-
-下载金山词霸每日一句（dsapi）历史数据归档 JSON，并生成年度汇总 JSON 与 README Markdown。
-固定处理最近 DEFAULT_DAYS 天（含当天，Asia/Shanghai 时区），不接受命令行参数。
+下载金山词霸每日一句（dsapi）历史数据归档：
+- 每日 JSON 对象
+- TTS 音频、分享图、配图（picture/picture2/picture3/picture4）
+并生成年度汇总 JSON 与 README Markdown。
 """
 
+import argparse
 import json
 import logging
 import time
 from datetime import datetime, timedelta
 from pathlib import Path
+from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
 
 import requests
@@ -34,11 +36,26 @@ TZ = ZoneInfo("Asia/Shanghai")
 # 最早允许的日期
 MIN_DATE = datetime(2018, 1, 1, tzinfo=TZ).date()
 
-# 每次运行处理的日期天数（含当天共 10 天）
+# 往前追溯天数（含当天共 10 天）
 DEFAULT_DAYS = 10
 
-# 网络请求重试间隔（秒）
+# 网络请求重试间隔（秒），共重试 3 次
 RETRY_DELAYS = [1, 2, 4]
+
+# 网络请求超时（秒）
+REQUEST_TIMEOUT = 30
+
+# 资源下载失败时的默认后缀
+DEFAULT_EXT = ".bin"
+
+# 图片字段名到输出文件前缀的映射（保证顺序固定）
+IMAGE_FIELDS = {
+    "fenxiang_img": "fenxiang",
+    "picture": "picture",
+    "picture2": "picture2",
+    "picture3": "picture3",
+    "picture4": "picture4",
+}
 
 # 日志配置
 logging.basicConfig(
@@ -48,6 +65,10 @@ logging.basicConfig(
 )
 logger = logging.getLogger("iciba-dsapi")
 
+
+# ---------------------------------------------------------------------------
+# 时间与日期工具
+# ---------------------------------------------------------------------------
 
 def today_shanghai():
     """返回 Asia/Shanghai 时区的当前日期（date 对象）。"""
@@ -62,14 +83,11 @@ def now_str_shanghai():
 def resolve_date_range():
     """
     固定返回最近 DEFAULT_DAYS 天的日期范围（含当天）。
-    enddate = 今天，startdate = enddate - (DEFAULT_DAYS - 1)。
-    若 startdate 早于 MIN_DATE，则裁剪到 MIN_DATE。
+    enddate = 今天，startdate = enddate 往前 DEFAULT_DAYS - 1 天。
     """
     today = today_shanghai()
     enddate = today
     startdate = enddate - timedelta(days=DEFAULT_DAYS - 1)
-    if startdate < MIN_DATE:
-        startdate = MIN_DATE
     return startdate, enddate
 
 
@@ -81,9 +99,23 @@ def iter_dates(startdate, enddate):
         cur += timedelta(days=1)
 
 
-def year_dir(year):
+# ---------------------------------------------------------------------------
+# 输出路径工具
+# ---------------------------------------------------------------------------
+
+def year_json_dir(year):
     """返回指定年份的单日 JSON 归档目录 Path 对象。"""
     return BASE_DIR / f"dsapi-json-{year}"
+
+
+def year_tts_dir(year):
+    """返回指定年份的 TTS 音频目录 Path 对象。"""
+    return BASE_DIR / f"dsapi-tts-{year}"
+
+
+def year_img_dir(prefix, year):
+    """返回指定图片类型（prefix）与年份的图片目录 Path 对象。"""
+    return BASE_DIR / f"dsapi-{prefix}-{year}"
 
 
 def year_json_path(year):
@@ -101,7 +133,7 @@ def find_daily_json(year, date_str):
     在 dsapi-json-{year}/ 中查找任意 dsapi-*-{date}.json 文件。
     存在则返回第一个匹配的 Path，否则返回 None。
     """
-    d = year_dir(year)
+    d = year_json_dir(year)
     if not d.is_dir():
         return None
     for p in d.glob(f"dsapi-*-{date_str}.json"):
@@ -110,23 +142,47 @@ def find_daily_json(year, date_str):
     return None
 
 
-def fetch_daily_json(date_str):
+def url_suffix(url):
     """
-    请求 API 获取指定日期的 JSON 对象。
+    从 URL 提取文件后缀（含点，如 .mp3 / .jpg）。
+    解析失败或无后缀时返回 DEFAULT_EXT。
+    """
+    if not url:
+        return DEFAULT_EXT
+    try:
+        path = urlparse(url).path
+    except ValueError:
+        return DEFAULT_EXT
+    suffix = Path(path).suffix
+    # 过滤异常长后缀（避免把奇怪路径当后缀）
+    if suffix and len(suffix) <= 10:
+        return suffix
+    return DEFAULT_EXT
+
+
+# ---------------------------------------------------------------------------
+# 网络请求工具
+# ---------------------------------------------------------------------------
+
+def http_get_with_retry(url, is_json):
+    """
+    带重试的 GET 请求。
+    is_json=True 时返回解析后的 JSON 对象；否则返回响应内容 bytes。
     最多重试 3 次（间隔 1s/2s/4s），全部失败返回 None。
     """
-    url = API_URL.format(date=date_str)
     last_err = None
     for attempt, delay in enumerate([0] + RETRY_DELAYS):
         if delay:
             time.sleep(delay)
         try:
-            resp = requests.get(url, timeout=15)
+            resp = requests.get(url, timeout=REQUEST_TIMEOUT)
             if resp.status_code != 200:
                 last_err = f"HTTP {resp.status_code}"
                 logger.warning("请求 %s 失败（第 %d 次）：%s", url, attempt + 1, last_err)
                 continue
-            return resp.json()
+            if is_json:
+                return resp.json()
+            return resp.content
         except (requests.RequestException, ValueError) as e:
             last_err = str(e)
             logger.warning("请求 %s 失败（第 %d 次）：%s", url, attempt + 1, last_err)
@@ -134,21 +190,88 @@ def fetch_daily_json(date_str):
     return None
 
 
+def fetch_daily_json(date_str):
+    """请求 API 获取指定日期的 JSON 对象；失败返回 None。"""
+    url = API_URL.format(date=date_str)
+    return http_get_with_retry(url, is_json=True)
+
+
+def download_resource(url, out_path, label):
+    """
+    下载单个资源（音频/图片）到 out_path。
+    已存在则跳过；下载失败返回 False；成功（或已存在）返回 True。
+    """
+    if not url:
+        return False
+    if out_path.is_file():
+        logger.info("跳过已存在：%s", out_path.name)
+        return True
+
+    content = http_get_with_retry(url, is_json=False)
+    if content is None:
+        logger.error("下载 %s 失败：%s", label, url)
+        return False
+
+    try:
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_bytes(content)
+    except OSError as e:
+        logger.error("写入 %s 失败：%s", out_path, e)
+        return False
+
+    logger.info("已下载 %s：%s", label, out_path.name)
+    return True
+
+
+# ---------------------------------------------------------------------------
+# 下载每日归档（JSON + 资源）
+# ---------------------------------------------------------------------------
+
+def download_daily_assets(data, date_str, year, sid):
+    """
+    根据单日 JSON 对象下载 TTS 与各类图片资源。
+    - TTS -> dsapi-tts-{year}/tts-{sid}-{date}.{后缀}
+    - fenxiang_img -> dsapi-fenxiang-{year}/fenxiang-{sid}-{date}.{后缀}
+    - picture/picture2/picture3/picture4 -> dsapi-{field}-{year}/{field}-{sid}-{date}.{后缀}
+    """
+    # TTS 音频
+    tts_url = data.get("tts")
+    if tts_url:
+        out = year_tts_dir(year) / f"tts-{sid}-{date_str}{url_suffix(tts_url)}"
+        download_resource(tts_url, out, "TTS")
+
+    # 图片资源
+    for field, prefix in IMAGE_FIELDS.items():
+        url = data.get(field)
+        if not url:
+            continue
+        out = year_img_dir(prefix, year) / f"{prefix}-{sid}-{date_str}{url_suffix(url)}"
+        download_resource(url, out, prefix)
+
+
 def download_archives(startdate, enddate):
     """
-    下载 [startdate, enddate] 区间内所有单日 JSON 归档。
-    已存在对应文件的日期跳过；最终失败的日期记录日志并继续。
-    返回实际写入的新文件 Path 列表。
+    下载 [startdate, enddate] 区间内所有单日 JSON 归档及其资源。
+    - 已存在对应 JSON 文件的日期跳过请求（但缺失的资源仍会补下载）
+    - 最终失败的日期记录日志并继续
+    返回实际写入的新 JSON 文件 Path 列表。
     """
     new_files = []
     for d in iter_dates(startdate, enddate):
         date_str = d.strftime("%Y-%m-%d")
         year = d.strftime("%Y")
 
-        # 已存在则跳过请求
         existing = find_daily_json(year, date_str)
         if existing is not None:
             logger.info("跳过已存在：%s", existing.name)
+            # 已存在 JSON，但仍尝试补下载缺失资源
+            try:
+                data = json.loads(existing.read_text(encoding="utf-8"))
+            except (OSError, ValueError) as e:
+                logger.error("读取 %s 失败：%s", existing, e)
+                continue
+            sid = str(data.get("sid") or "0000")
+            download_daily_assets(data, date_str, year, sid)
             continue
 
         data = fetch_daily_json(date_str)
@@ -157,7 +280,7 @@ def download_archives(startdate, enddate):
             continue
 
         sid = str(data.get("sid") or "0000")
-        out_dir = year_dir(year)
+        out_dir = year_json_dir(year)
         out_dir.mkdir(parents=True, exist_ok=True)
         out_path = out_dir / f"dsapi-{sid}-{date_str}.json"
 
@@ -172,16 +295,23 @@ def download_archives(startdate, enddate):
         logger.info("已写入：%s", out_path.name)
         new_files.append(out_path)
 
+        # 下载关联资源
+        download_daily_assets(data, date_str, year, sid)
+
     return new_files
 
+
+# ---------------------------------------------------------------------------
+# 年度汇总 JSON
+# ---------------------------------------------------------------------------
 
 def rebuild_year_json(year):
     """
     全量重建 dsapi-json-{year}.json。
     扫描 dsapi-json-{year}/dsapi-{sid}-{date}.json，
-    主排序 sid 升序（不去重），缺失 sid 时按 date 升序。
+    主排序 sid 升序（不去重），次排序 date 升序；sid 缺失时视为空串。
     """
-    d = year_dir(year)
+    d = year_json_dir(year)
     if not d.is_dir():
         logger.warning("目录不存在，跳过汇总：%s", d)
         return
@@ -198,7 +328,7 @@ def rebuild_year_json(year):
         records.append(obj)
 
     def sort_key(obj):
-        """排序键：(sid 升序, date 升序)，sid 缺失时视为空串。"""
+        """排序键：(sid 升序, dateline 升序)，sid 缺失时视为空串。"""
         sid = obj.get("sid")
         sid_key = str(sid) if sid else ""
         dateline = str(obj.get("dateline") or "")
@@ -215,6 +345,10 @@ def rebuild_year_json(year):
     except OSError as e:
         logger.error("写入 %s 失败：%s", out, e)
 
+
+# ---------------------------------------------------------------------------
+# 年度 Markdown
+# ---------------------------------------------------------------------------
 
 def escape_cell(value):
     """表格单元格转义：None/空显示 -，| 转义为 \\|，换行替换为空格。"""
@@ -303,12 +437,19 @@ def need_rebuild(year, has_new_files):
     return False
 
 
+# ---------------------------------------------------------------------------
+# 入口
+# ---------------------------------------------------------------------------
+
 def main():
     """脚本入口：固定最近 DEFAULT_DAYS 天，下载归档并按需重建年度汇总 JSON 与 MD。"""
-    startdate, enddate = resolve_date_range()
-    logger.info("日期范围：%s ~ %s（共 %d 天）", startdate, enddate, DEFAULT_DAYS)
+    # 保留 argparse 以兼容可能的外部调用，但不接受日期参数
+    argparse.ArgumentParser(description="下载金山词霸每日一句历史数据归档").parse_args()
 
-    # 下载归档
+    startdate, enddate = resolve_date_range()
+    logger.info("日期范围：%s ~ %s", startdate, enddate)
+
+    # 下载归档（JSON + 资源）
     new_files = download_archives(startdate, enddate)
 
     # 收集涉及的年份
