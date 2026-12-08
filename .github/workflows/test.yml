@@ -1,5 +1,5 @@
 # .github/workflows/iciba-dsapi-all.yml
-name: iciba-dsapi-all
+name: test
 
 on:
   workflow_dispatch:
@@ -40,7 +40,7 @@ jobs:
 
       - name: Run iciba-dsapi-all script
         run: |
-          python iciba-dsapi-all.py \
+          python test.py \
             --startdate "${{ inputs.startdate }}" \
             --enddate "${{ inputs.enddate }}"
 
