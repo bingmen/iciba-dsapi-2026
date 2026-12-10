@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-10 00:17:52 UTC+8
+> 最后更新: 2026-12-11 01:55:25 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -348,3 +348,4 @@
 | 6163 | 2026-12-08 | Your breath in the cold proves you are trying. | 寒风里的白气，是你努力过的证明。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/a889cc187a30ed2b89a6b8555b18c599.mp3) | [![2026-12-08](https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png)](https://staticedu-wps-cache.iciba.com/image/bf810a71e8649779e08d80b15c990144.png) |
 | 6164 | 2026-12-09 | A simple bowl of dumplings can beat any feast. | 一碗简单的饺子，胜过任何盛宴。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/dfd7ed304c307ec1e30b35bfd2790e19.mp3) | [![2026-12-09](https://staticedu-wps-cache.iciba.com/image/1bd9fd6fd69be24278d4d570ae3e7922.png)](https://staticedu-wps-cache.iciba.com/image/1bd9fd6fd69be24278d4d570ae3e7922.png) |
 | 6165 | 2026-12-10 | It is only with the heart that one can see rightly. | 只有用心，才能看得清楚。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/891c6b788ae6ba3adb696eededc39664.mp3) | [![2026-12-10](https://staticedu-wps-cache.iciba.com/image/faf1e35b54a16352da220b719967ab1c.png)](https://staticedu-wps-cache.iciba.com/image/faf1e35b54a16352da220b719967ab1c.png) |
+| 6166 | 2026-12-11 | Even if ordinary and clumsy, not giving up is itself a shining point. | 即使平凡笨拙，不放弃本身就是闪光点。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/9bc792695508ac8470eb2870c94af707.mp3) | [![2026-12-11](https://staticedu-wps-cache.iciba.com/image/4915e8234d55437b1e13e92e647354f0.png)](https://staticedu-wps-cache.iciba.com/image/4915e8234d55437b1e13e92e647354f0.png) |
