@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-13 01:55:52 UTC+8
+> 最后更新: 2026-12-14 01:18:30 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -351,3 +351,4 @@
 | 6166 | 2026-12-11 | Even if ordinary and clumsy, not giving up is itself a shining point. | 即使平凡笨拙，不放弃本身就是闪光点。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/9bc792695508ac8470eb2870c94af707.mp3) | [![2026-12-11](https://staticedu-wps-cache.iciba.com/image/4915e8234d55437b1e13e92e647354f0.png)](https://staticedu-wps-cache.iciba.com/image/4915e8234d55437b1e13e92e647354f0.png) |
 | 6167 | 2026-12-12 | Every road offers its own unique scenery, and every person is a singular existence. | 每一条路都是独特的风景，每一个人都是唯一的存在。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/e8d679024b83eda80113c0aaf788faef.mp3) | [![2026-12-12](https://staticedu-wps-cache.iciba.com/image/0af5bc0b281d1cbf47646954c4cc3d13.png)](https://staticedu-wps-cache.iciba.com/image/0af5bc0b281d1cbf47646954c4cc3d13.png) |
 | 6168 | 2026-12-13 | Streetlights come on early, like patient friends. | 路灯亮得早了，像耐心的朋友。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/481cf0b9beac8b6940225008b6914134.mp3) | [![2026-12-13](https://staticedu-wps-cache.iciba.com/image/6de8b2ea3cf7db8aeb15db89a67010e7.png)](https://staticedu-wps-cache.iciba.com/image/6de8b2ea3cf7db8aeb15db89a67010e7.png) |
+| 6169 | 2026-12-14 | Ice on the river is just water practicing patience. | 河面的冰，是水在练习耐心。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/19f6ac2fb616287bd70c4fc987c6110f.mp3) | [![2026-12-14](https://staticedu-wps-cache.iciba.com/image/f536456fd916ef3ae59e865b7e80d0f9.png)](https://staticedu-wps-cache.iciba.com/image/f536456fd916ef3ae59e865b7e80d0f9.png) |
