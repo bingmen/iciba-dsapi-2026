@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-15 02:54:25 UTC+8
+> 最后更新: 2026-12-16 06:52:38 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -353,3 +353,4 @@
 | 6168 | 2026-12-13 | Streetlights come on early, like patient friends. | 路灯亮得早了，像耐心的朋友。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/481cf0b9beac8b6940225008b6914134.mp3) | [![2026-12-13](https://staticedu-wps-cache.iciba.com/image/6de8b2ea3cf7db8aeb15db89a67010e7.png)](https://staticedu-wps-cache.iciba.com/image/6de8b2ea3cf7db8aeb15db89a67010e7.png) |
 | 6169 | 2026-12-14 | Ice on the river is just water practicing patience. | 河面的冰，是水在练习耐心。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/19f6ac2fb616287bd70c4fc987c6110f.mp3) | [![2026-12-14](https://staticedu-wps-cache.iciba.com/image/f536456fd916ef3ae59e865b7e80d0f9.png)](https://staticedu-wps-cache.iciba.com/image/f536456fd916ef3ae59e865b7e80d0f9.png) |
 | 6170 | 2026-12-15 | It is not in the stars to hold our destiny but in ourselves. | 掌握我们命运的不是星辰，而是我们自己。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/ed6dafc8136257ddec236d14baf7da07.mp3) | [![2026-12-15](https://staticedu-wps-cache.iciba.com/image/893b784884b09c6133a11f8b91edcb21.png)](https://staticedu-wps-cache.iciba.com/image/893b784884b09c6133a11f8b91edcb21.png) |
+| 6171 | 2026-12-16 | Winter light turns an ordinary walk into gold. | 冬日的光，把平常的散步镀成金色。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/fafd9c540dfe5472e1b00ab30cab49ee.mp3) | [![2026-12-16](https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png)](https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png) |
