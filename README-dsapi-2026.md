@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-17 17:30:40 UTC+8
+> 最后更新: 2026-12-18 17:21:21 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -355,3 +355,4 @@
 | 6170 | 2026-12-15 | It is not in the stars to hold our destiny but in ourselves. | 掌握我们命运的不是星辰，而是我们自己。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/ed6dafc8136257ddec236d14baf7da07.mp3) | [![2026-12-15](https://staticedu-wps-cache.iciba.com/image/893b784884b09c6133a11f8b91edcb21.png)](https://staticedu-wps-cache.iciba.com/image/893b784884b09c6133a11f8b91edcb21.png) |
 | 6171 | 2026-12-16 | Winter light turns an ordinary walk into gold. | 冬日的光，把平常的散步镀成金色。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/fafd9c540dfe5472e1b00ab30cab49ee.mp3) | [![2026-12-16](https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png)](https://staticedu-wps-cache.iciba.com/image/15e20a0004dfd48b43eb6b2643f2e9d8.png) |
 | 6172 | 2026-12-17 | The warmest hats are the ones knitted by hand. | 最暖的帽子，是亲手织的那顶。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/507f7305100bd340c307529fed654493.mp3) | [![2026-12-17](https://staticedu-wps-cache.iciba.com/image/91143d8d2d20bae253c6179a425215ef.png)](https://staticedu-wps-cache.iciba.com/image/91143d8d2d20bae253c6179a425215ef.png) |
+| 6173 | 2026-12-18 | Cold hands, warm tea, and a plan for tomorrow. | 手是凉的，茶是热的，明天有着落。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/ba391aa4c8feb77373fca08a70564e52.mp3) | [![2026-12-18](https://staticedu-wps-cache.iciba.com/image/6fa91cfa0281ea2edc3a6aae4d27629d.png)](https://staticedu-wps-cache.iciba.com/image/6fa91cfa0281ea2edc3a6aae4d27629d.png) |
