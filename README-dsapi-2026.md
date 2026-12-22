@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-21 18:19:58 UTC+8
+> 最后更新: 2026-12-22 17:58:51 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -359,3 +359,4 @@
 | 6174 | 2026-12-19 | Even frozen rivers remember which way to run. | 封冻的河，也记得自己奔流的方向。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/2f32cc1c517f14356e0233037d2b8f69.mp3) | [![2026-12-19](https://staticedu-wps-cache.iciba.com/image/c31f8ad139c9c2fa15726e0c3c8a939c.png)](https://staticedu-wps-cache.iciba.com/image/c31f8ad139c9c2fa15726e0c3c8a939c.png) |
 | 6175 | 2026-12-20 | Count the streetlights, and feel less alone. | 数一数路灯，就没那么孤单。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/6a77626c8eaf596bca96637ad2506f5d.mp3) | [![2026-12-20](https://staticedu-wps-cache.iciba.com/image/27f7b1335c9f97f642e7849eefeb066c.png)](https://staticedu-wps-cache.iciba.com/image/27f7b1335c9f97f642e7849eefeb066c.png) |
 | 6176 | 2026-12-21 | The longest night of the year is already turning. | 一年中最长的夜，已经开始转向白天。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/7adf3ed2a52bf9955fd72dd0cb486904.mp3) | [![2026-12-21](https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png)](https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png) |
+| 6177 | 2026-12-22 | Winter solstice: the longest night rolls out the returning light. | 冬至：最长的夜，铺好了光的归途。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/9f538483eb768017f5b840b1de93f01d.mp3) | [![2026-12-22](https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png)](https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png) |
