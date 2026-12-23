@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-22 17:58:51 UTC+8
+> 最后更新: 2026-12-23 17:45:23 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -360,3 +360,4 @@
 | 6175 | 2026-12-20 | Count the streetlights, and feel less alone. | 数一数路灯，就没那么孤单。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/6a77626c8eaf596bca96637ad2506f5d.mp3) | [![2026-12-20](https://staticedu-wps-cache.iciba.com/image/27f7b1335c9f97f642e7849eefeb066c.png)](https://staticedu-wps-cache.iciba.com/image/27f7b1335c9f97f642e7849eefeb066c.png) |
 | 6176 | 2026-12-21 | The longest night of the year is already turning. | 一年中最长的夜，已经开始转向白天。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/7adf3ed2a52bf9955fd72dd0cb486904.mp3) | [![2026-12-21](https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png)](https://staticedu-wps-cache.iciba.com/image/13f918bbcd0cccd626fb332b5683fa46.png) |
 | 6177 | 2026-12-22 | Winter solstice: the longest night rolls out the returning light. | 冬至：最长的夜，铺好了光的归途。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/9f538483eb768017f5b840b1de93f01d.mp3) | [![2026-12-22](https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png)](https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png) |
+| 6178 | 2026-12-23 | Dumplings in the pot, and the year feels held. | 锅里的饺子翻滚，一年被稳稳接住。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/647cd75f4effd9a270c315d90ed74056.mp3) | [![2026-12-23](https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png)](https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png) |
