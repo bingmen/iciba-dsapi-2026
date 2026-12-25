@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-24 18:00:49 UTC+8
+> 最后更新: 2026-12-25 18:06:40 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -362,3 +362,4 @@
 | 6177 | 2026-12-22 | Winter solstice: the longest night rolls out the returning light. | 冬至：最长的夜，铺好了光的归途。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/9f538483eb768017f5b840b1de93f01d.mp3) | [![2026-12-22](https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png)](https://staticedu-wps-cache.iciba.com/image/9fa02e36ac2bcabb9c68291f93f0029e.png) |
 | 6178 | 2026-12-23 | Dumplings in the pot, and the year feels held. | 锅里的饺子翻滚，一年被稳稳接住。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/647cd75f4effd9a270c315d90ed74056.mp3) | [![2026-12-23](https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png)](https://staticedu-wps-cache.iciba.com/image/784c6b2e11fc19ba7012ed4af09be88f.png) |
 | 6179 | 2026-12-24 | We read to know we are not alone. | 我们阅读，是为了知道自己并不孤独。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/33e83bab8b2754bfa0216bca7353d258.mp3) | [![2026-12-24](https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png)](https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png) |
+| 6180 | 2026-12-25 | May you gather the courage to greet the new sun. | 愿你攒足勇气，迎接新的太阳。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/82bcad575fcfe54cfe823d9fa6072c28.mp3) | [![2026-12-25](https://staticedu-wps-cache.iciba.com/image/fa4b5950b8f0fbcf41f22251595ca033.png)](https://staticedu-wps-cache.iciba.com/image/fa4b5950b8f0fbcf41f22251595ca033.png) |
