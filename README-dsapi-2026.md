@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-26 17:38:40 UTC+8
+> 最后更新: 2026-12-27 17:59:36 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -364,3 +364,4 @@
 | 6179 | 2026-12-24 | We read to know we are not alone. | 我们阅读，是为了知道自己并不孤独。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/33e83bab8b2754bfa0216bca7353d258.mp3) | [![2026-12-24](https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png)](https://staticedu-wps-cache.iciba.com/image/4cca504b88b0287c7950f23e32634b9c.png) |
 | 6180 | 2026-12-25 | May you gather the courage to greet the new sun. | 愿你攒足勇气，迎接新的太阳。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/82bcad575fcfe54cfe823d9fa6072c28.mp3) | [![2026-12-25](https://staticedu-wps-cache.iciba.com/image/fa4b5950b8f0fbcf41f22251595ca033.png)](https://staticedu-wps-cache.iciba.com/image/fa4b5950b8f0fbcf41f22251595ca033.png) |
 | 6181 | 2026-12-26 | The colder it gets, the more you appreciate the weight of warmth. | 越是寒冷，越能体会温暖的重量。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/6473e04fa15c44f6a0e3836b14b0a413.mp3) | [![2026-12-26](https://staticedu-wps-cache.iciba.com/image/87cd9df4030e79417e2a721eddf15a4e.png)](https://staticedu-wps-cache.iciba.com/image/87cd9df4030e79417e2a721eddf15a4e.png) |
+| 6182 | 2026-12-27 | Open the curtains; the winter sun kept its promise. | 拉开窗帘，冬日的太阳守约而至。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/f444ae49357e7a8be129838566b03c08.mp3) | [![2026-12-27](https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png)](https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png) |
