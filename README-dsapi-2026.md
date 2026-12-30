@@ -1,6 +1,6 @@
 # 词霸每日一句 - 2026
 
-> 最后更新: 2026-12-29 18:41:34 UTC+8
+> 最后更新: 2026-12-30 18:29:31 UTC+8
 
 | 编号 | 日期 | 每日一句 | 中文释义 | 中文解读 | 朗读 | 分享图 |
 | :---: | :---: | :--- | :--- | :--- | :---: | :---: |
@@ -367,3 +367,4 @@
 | 6182 | 2026-12-27 | Open the curtains; the winter sun kept its promise. | 拉开窗帘，冬日的太阳守约而至。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/f444ae49357e7a8be129838566b03c08.mp3) | [![2026-12-27](https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png)](https://staticedu-wps-cache.iciba.com/image/0e275ffaa9f54cbe0d87022815c282b9.png) |
 | 6183 | 2026-12-28 | The year is packing its bags, slowly and kindly. | 一年正在收拾行囊，缓慢而温柔。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/33610bd3558ff35bc7bbc875f3ff62bb.mp3) | [![2026-12-28](https://staticedu-wps-cache.iciba.com/image/a1c913924fe2f59869e2b92d3cd501e6.png)](https://staticedu-wps-cache.iciba.com/image/a1c913924fe2f59869e2b92d3cd501e6.png) |
 | 6184 | 2026-12-29 | Old calendars are stories waiting to be told again. | 旧日历，是等着被再讲一遍的故事。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/779c72f9338f42196f46b428ad1d1330.mp3) | [![2026-12-29](https://staticedu-wps-cache.iciba.com/image/d8a9e9d3e3203b3ddbf5662a90e14627.png)](https://staticedu-wps-cache.iciba.com/image/d8a9e9d3e3203b3ddbf5662a90e14627.png) |
+| 6185 | 2026-12-30 | Tomorrow is a blank page with better weather. | 明天是一张空白页，天气会更好。 | 新版每日一句 | [TTS](https://staticedu-wps-cache.iciba.com/audio/adb837b1d11363d409dd138406fd2d68.mp3) | [![2026-12-30](https://staticedu-wps-cache.iciba.com/image/41db0f09428a72736c42cd01ce5a0a24.png)](https://staticedu-wps-cache.iciba.com/image/41db0f09428a72736c42cd01ce5a0a24.png) |
